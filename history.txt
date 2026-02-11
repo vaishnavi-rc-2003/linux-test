@@ -1,0 +1,28 @@
+    2  mkdir git_repo_project
+    3  cd git_repo_project/
+    5  git config --global init.defaultBranch main
+    6  git init
+    8  git status
+    9  vi file1.txt
+   10  git status
+   11  git add file1.txt 
+   12  git commit -m "first repo push"
+   13  git status
+   14  git config --global user.name "vaishnavi-rc-2003"
+   15  git config --global user.email "vaishnavircvaishnavi@gmail.com"
+   24  git remote -v
+#############################################
+need to setup ssh key for the first time from your machine
+   25  cd /home/ubuntu/.ssh/
+   26  ls
+   27  ssh-keygen
+   28  ls
+   29  cat id_ed25519.pub 
+copy public key and paste it in github dashboard-> repo->settings-> deploy key-> add deploy key-> paste public key
+###########################################################################
+   32  git remote -v
+   33  git remote set-url origin git@github.com:vaishnavi-rc-2003/linux-test.git
+   34  git remote -v
+   35  ssh -T git@github.com
+   37  git push --set-upstream origin master
+   38  git status
