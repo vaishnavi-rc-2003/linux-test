@@ -1,0 +1,8 @@
+  144  gh repo clone vaishnavi-rc-2003/linux-test
+  145  gh auth login
+  161  vi text.txt
+  162  git status
+  163  git add text.txt
+  164  git status
+  165  git commit -m "added new changes"
+  167  git push --set-upstream origin main
