@@ -1,0 +1,225 @@
+    1  uname-a
+    2  uname
+    3  hostname
+    4  date
+    5  uname
+    6  hostname
+    7  date
+    8  cal
+    9  bcow
+   10  bcaw
+   11  lsblk
+   12  uptime
+   13  dmidecode
+   14  top
+   15  cam
+   16  umask
+   17  scp
+   18  git commit
+   19  uname
+   20  hostname
+   21  date
+   22  top
+   23  uname
+   24  hostname
+   25  date
+   26  top
+   27  ls
+   28  git inil
+   29  git init
+   30  git config
+   31  ls
+   32  git status
+   33  git history
+   34  git-practice history
+   35  -/git practice pwd
+   36  git --help
+   37  c
+   38  ls
+   39  history
+   40  git
+   41  git --help
+   42  git help
+   43  mkdir git-practice
+   44  cd git-practice
+   45  d git-practice
+   46  git config
+   47  ls
+   48  git status
+   49  history
+   50  history > history feb8.txt
+   51  history > history feb08.txt
+   52  history > history_feb08.txt
+   53  ls lrt
+   54  ls
+   55  mkdir linux-test
+   56  ls
+   57  cd linux-test/
+   58  ls
+   59  pwd
+   60  vi test1.txt
+   61  ls
+   62  mkdir linux-test
+   63  ls
+   64  cd linus-test
+   65  ls
+   66  pwd
+   67  vi test1.txt
+   68  ls
+   69  pwd
+   70  ls -lrt
+   71  chmod 777 test1.text
+   72  ls -lrt
+   73  history
+   74  git
+   75  git --help
+   76  mkdir git-practice
+   77  cd git-practice
+   78  ls
+   79  git init
+   80  git config --global init.defaultBranch main
+   81  ls
+   82  git status
+   83  pwd
+   84  history
+   85  history > history_feb08.txt
+   86  ls -lrt
+   87  vi history_feb08.txt
+   88  ls
+   89  git status
+   90  git add
+   91  git add .
+   92  git add   .
+   93  git init
+   94  mkdir git-practice
+   95  pwd
+   96  git add  .
+   97  ls
+   98  rm
+   99  git add .
+  100  ls -la git-practice
+  101  rm -rf git-practice/ .git
+  102  git add .
+  103  git commit -m " 3123 file has been created"
+  104  ls
+  105  cd git-practice
+  106  ls
+  107  cd linus-test
+  108  cd linux-test
+  109  ls -a
+  110  git init
+  111  git add .
+  112  git commit -m "#123 file has been created"
+  113  git login
+  114  ls
+  115  git config --global user.name "vaishnavi-rc-2003"
+  116  git config --global user.email "vaishnavircvaishnavi@gmail.com"
+  117  git remote add origin https://github.com/vaishnavi-rc-2003/linux-test
+  118  git remote -v
+  119  git push -u origin main
+  120  git clone https://github.com/vaishnavi-rc-2003/linux-test.git
+  121  touch text.txt
+  122  ls
+  123  git init
+  124  git add .
+  125  git remote add origin https://github.com/vaishnavi-rc-2003/linux-test.git
+  126  git remote -v
+  127  git branch -m main
+  128  git push -u origin main
+  129  clear
+  130  mkdir git-test
+  131  cd git-test/
+  132  git init
+  133  ls
+  134  git status
+  135  vi abc.txt
+  136  git status
+  137  git add .
+  138  git commit -m "git pushing"
+  139  git push
+  140  cd ..
+  141  rm -rf git-test/
+  142  gh repo clone vaishnavi-rc-2003/linux-test
+  143  sudo apt  install gh
+  144  gh repo clone vaishnavi-rc-2003/linux-test
+  145  gh auth login
+  146  ls
+  147  cd linux-test/
+  148  ls
+  149  git remote -v
+  150  ls
+  151  git status
+  152  git add .
+  153  git commit -m "added new changes"
+  154  git status
+  155  git add .
+  156  ls
+  157  cd linux-test/
+  158  ls
+  159  cd..
+  160  cd ..
+  161  vi text.txt 
+  162  git status
+  163  git add text.txt 
+  164  git status
+  165  git commit -m "added new changes"
+  166  git push
+  167  git push --set-upstream origin main
+  168  history
+  169  history > historyfeb12.txt
+  170  vi historyfeb12.txt 
+  171  ls
+  172  git branh -a
+  173  git branch -a
+  174  git checkout main 
+  175  git checkout master
+  176  git remote -v
+  177  ls
+  178  vi text.txt 
+  179  git status
+  180  vi historyfeb12.txt 
+  181  vi git_access.txt
+  182  git status
+  183  git add git_access.txt 
+  184  git commit -m "added new changes"
+  185  git push --set-upstream origin master
+  186  git push --set-upstream origin main
+  187  mkdir git_repo_project
+  188  cd git_repo_project/
+  189  git config --global init.defaultBranch main
+  190  git init
+  191  git status
+  192  vi file1.txt
+  193  mkdir devops
+  194  cd devops
+  195  ls
+  196  vaish_1.txt
+  197  vaish.txt
+  198  nano 1.txt
+  199  ls
+  200  git init
+  201  ls
+  202  git status
+  203  add .
+  204  git add .
+  205  git status
+  206  git commit -m "to add 1.txt"
+  207  git status
+  208  git remote add origin "https://github.com/vaishnavi-rc-2003/linus-test.git
+  209  git remote add origin "https://github.com/vaishnavi-rc-2003/linux-test.git"
+  210  git push origin master
+  211  git push origin main
+  212  git pull origin main
+  213  git config pull.rebase false
+  214  git pull origin main
+  215  git pull origin main --allow-unrelated-histories
+  216  git push origin main
+  217  main
+  218  git remote -v
+  219  ls
+  220  git log --oneline
+  221  git status
+  222  git remote -v
+  223  git branch
+  224  ls
+  225  history > linux_commands.txt
